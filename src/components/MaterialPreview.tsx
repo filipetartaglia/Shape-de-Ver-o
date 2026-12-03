@@ -1,9 +1,10 @@
+import Image from "next/image";
 import SectionWrapper from "./SectionWrapper";
 
 export default function MaterialPreview() {
   return (
     <SectionWrapper bg="dark">
-      <div className="text-center mb-16">
+      <div className="text-center mb-12">
         <h2 className="font-headline text-4xl md:text-5xl text-brand-offwhite">
           VEJA EXATAMENTE O QUE TEM <span className="text-brand-green-accent">POR DENTRO</span>
         </h2>
@@ -11,6 +12,29 @@ export default function MaterialPreview() {
           Um sistema completo projetado para tirar as dúvidas da sua cabeça e colocar um plano claro nas suas mãos.
         </p>
       </div>
+
+      <figure className="mb-12">
+        <div className="rounded-2xl overflow-hidden border border-neutral-800 bg-neutral-900 shadow-2xl">
+          <div className="h-9 bg-neutral-900 border-b border-neutral-800 flex items-center px-4 gap-1.5">
+            <span className="w-2.5 h-2.5 rounded-full bg-neutral-700" />
+            <span className="w-2.5 h-2.5 rounded-full bg-neutral-700" />
+            <span className="w-2.5 h-2.5 rounded-full bg-neutral-700" />
+            <span className="ml-3 font-body text-[11px] tracking-wide text-neutral-500">
+              Plataforma Shape de Verão
+            </span>
+          </div>
+          <Image
+            src="/images/plataforma-por-dentro.jpg"
+            alt="Tela da plataforma com os módulos: O Método, Execução do Treino, Execução da Alimentação, Execução de 8 Semanas e o bônus Guia e Protocolo."
+            width={1024}
+            height={454}
+            className="w-full h-auto"
+          />
+        </div>
+        <figcaption className="font-body text-sm text-neutral-500 text-center mt-4">
+          É isso que você encontra ao entrar: método, treino, alimentação, as 8 semanas e o bônus, cada um no seu módulo.
+        </figcaption>
+      </figure>
 
       <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
         
